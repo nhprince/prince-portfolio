@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nhprince.dpdns.org/sitemap.xml
